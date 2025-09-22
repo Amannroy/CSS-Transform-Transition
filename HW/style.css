@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+}
+
+.universe {
+  position: relative;
+  height: 600px;
+  width: 600px;
+}
+
+/* Sun */
+.sun {
+  height: 100px;
+  width: 100px;
+  background: yellow;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 40px yellow;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: black;
+}
+
+/* Orbits */
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: center;
+  animation: rotate linear infinite;
+}
+
+/* Mercury */
+.mercury {
+  height: 150px;
+  width: 150px;
+  margin-left: -75px;
+  margin-top: -75px;
+  animation-duration: 5s;
+}
+
+/* Earth */
+.earth {
+  height: 250px;
+  width: 250px;
+  margin-left: -125px;
+  margin-top: -125px;
+  animation-duration: 10s;
+}
+
+/* Mars */
+.mars {
+  height: 350px;
+  width: 350px;
+  margin-left: -175px;
+  margin-top: -175px;
+  animation-duration: 15s;
+}
+
+/* Planets */
+.planet {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.mercury .planet {
+  background: gray;
+}
+
+.earth .planet {
+  background: blue;
+}
+
+.mars .planet {
+  background: red;
+}
+
+/* Orbit animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
